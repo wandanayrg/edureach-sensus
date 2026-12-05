@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Scrollable container for the first page of the survey: Child Info -->
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"> <!-- Ensures content fills height even if small -->
+
+    <!-- Vertical stack for all child-related inputs -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Page header title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Child Information"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/purple_700" />
+
+        <!-- Input field for child's name -->
+        <EditText
+            android:id="@+id/etChildName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Child's Full Name *"
+            android:inputType="textPersonName"
+            android:padding="12dp"
+            android:layout_marginTop="16dp"
+            android:background="@android:drawable/editbox_background" />
+
+        <!-- Input field for child's age -->
+        <EditText
+            android:id="@+id/etChildAge"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Age (years) *"
+            android:inputType="numberDecimal"
+            android:padding="12dp"
+            android:layout_marginTop="16dp"
+            android:background="@android:drawable/editbox_background" />
+
+        <!-- Label for the reason radio group -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Reason not in school *"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="@color/purple_700"
+            android:layout_marginTop="24dp" />
+
+        <!-- Group of options for excluding reasons -->
+        <RadioGroup
+            android:id="@+id/radioGroupReason"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp">
+
+            <!-- Individual reason options -->
+            <RadioButton android:id="@+id/radio_cost" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Cost (fees, uniforms, books)" android:padding="8dp" />
+            <RadioButton android:id="@+id/radio_distance" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Distance to school too far" android:padding="8dp" />
+            <RadioButton android:id="@+id/radio_disability" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Disability/Special needs" android:padding="8dp" />
+            <RadioButton android:id="@+id/radio_marriage" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Early marriage" android:padding="8dp" />
+            <RadioButton android:id="@+id/radio_work" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Child labor/work" android:padding="8dp" />
+            <RadioButton android:id="@+id/radio_conflict" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Conflict/Displacement" android:padding="8dp" />
+            <RadioButton android:id="@+id/radio_other" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Other" android:padding="8dp" />
+
+        </RadioGroup>
+
+        <!-- Details field for 'Other' reason, shown dynamically in code -->
+        <EditText
+            android:id="@+id/etReasonOther"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Please specify"
+            android:inputType="textMultiLine"
+            android:maxLines="3"
+            android:padding="12dp"
+            android:layout_marginTop="8dp"
+            android:background="@android:drawable/editbox_background"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+</androidx.core.widget.NestedScrollView>

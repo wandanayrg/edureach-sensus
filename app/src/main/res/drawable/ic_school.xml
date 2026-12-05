@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Vector drawable for the school/education icon -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Path defining the graduation cap icon shape -->
+    <path
+        android:fillColor="#8B5A3C"
+        android:pathData="M12,3L1,9l11,6 11,-6 -11,-6zM3,11l9,5 9,-5v5l-9,5 -9,-5z"/>
+</vector>

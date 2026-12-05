@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Scrollable container for the final page of the survey: Additional Info -->
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <!-- Vertical stack for notes and final instructions -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Page header title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Additional Information"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/purple_700" />
+
+        <!-- Multi-line input field for interviewer notes -->
+        <EditText
+            android:id="@+id/etInterviewNotes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Interview Notes"
+            android:gravity="top"
+            android:inputType="textMultiLine"
+            android:lines="6"
+            android:maxLines="10"
+            android:padding="12dp"
+            android:layout_marginTop="16dp"
+            android:background="@android:drawable/editbox_background" />
+
+        <!-- Guidance text for the user before submission -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="center"
+            android:text="Review your answers before submitting"
+            android:textSize="12sp"
+            android:textStyle="italic" />
+
+    </LinearLayout>
+
+</androidx.core.widget.NestedScrollView>

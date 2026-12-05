@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Main container that allows the form to be scrollable on smaller screens -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@android:color/white">
+
+    <!-- Vertical stack for all form elements -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Title header for the edit screen -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Edit Survey"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/purple_700"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Section header for Child Details -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Child Information"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/purple_700" />
+
+        <!-- Input field for child's full name -->
+        <EditText
+            android:id="@+id/etChildName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Child's Full Name *"
+            android:padding="12dp"
+            android:layout_marginTop="8dp"
+            android:background="@android:drawable/editbox_background" />
+
+        <!-- Input field for child's age -->
+        <EditText
+            android:id="@+id/etChildAge"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Age (years) *"
+            android:inputType="numberDecimal"
+            android:padding="12dp"
+            android:layout_marginTop="8dp"
+            android:background="@android:drawable/editbox_background" />
+
+        <!-- Label for the reason selection -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Reason not in school *"
+            android:layout_marginTop="16dp" />
+
+        <!-- Group of options for selecting the reason -->
+        <RadioGroup
+            android:id="@+id/radioGroupReason"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp">
+
+            <RadioButton android:id="@+id/radio_cost" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Cost (fees, uniforms, books)" />
+            <RadioButton android:id="@+id/radio_distance" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Distance to school too far" />
+            <RadioButton android:id="@+id/radio_disability" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Disability/Special needs" />
+            <RadioButton android:id="@+id/radio_marriage" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Early marriage" />
+            <RadioButton android:id="@+id/radio_work" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Child labor/work" />
+            <RadioButton android:id="@+id/radio_conflict" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Conflict/Displacement" />
+            <RadioButton android:id="@+id/radio_other" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Other" />
+
+        </RadioGroup>
+
+        <!-- Hidden field that appears only when 'Other' is selected -->
+        <EditText
+            android:id="@+id/etReasonOther"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Please specify"
+            android:padding="12dp"
+            android:layout_marginTop="8dp"
+            android:background="@android:drawable/editbox_background"
+            android:visibility="gone" />
+
+        <!-- Section header for Location Details -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Location"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/purple_700"
+            android:layout_marginTop="16dp" />
+
+        <!-- Dropdown for selecting the district -->
+        <Spinner
+            android:id="@+id/spinnerDistrict"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="8dp" />
+
+        <!-- Section header for Guardian Details -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Guardian Information"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/purple_700"
+            android:layout_marginTop="16dp" />
+
+        <!-- Input field for guardian's name -->
+        <EditText
+            android:id="@+id/etGuardianName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Guardian Name *"
+            android:padding="12dp"
+            android:layout_marginTop="8dp"
+            android:background="@android:drawable/editbox_background" />
+
+        <!-- Input field for guardian's phone number -->
+        <EditText
+            android:id="@+id/etGuardianPhone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Phone Number *"
+            android:inputType="phone"
+            android:padding="12dp"
+            android:layout_marginTop="8dp"
+            android:background="@android:drawable/editbox_background" />
+
+        <!-- Label for media/photo section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Photo"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/purple_700"
+            android:layout_marginTop="16dp" />
+
+        <!-- Horizontal layout for camera and gallery buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp">
+
+            <Button android:id="@+id/btnTakePhoto" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="TAKE PHOTO" />
+            <Button android:id="@+id/btnPickImage" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="8dp" android:text="GALLERY" />
+
+        </LinearLayout>
+
+        <!-- Preview area for the captured or selected image -->
+        <ImageView
+            android:id="@+id/ivPhotoPreview"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginTop="8dp"
+            android:scaleType="centerCrop"
+            android:background="@android:drawable/editbox_background"
+            android:visibility="gone" />
+
+        <!-- Button to clear the photo from the record -->
+        <Button
+            android:id="@+id/btnRemovePhoto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="REMOVE PHOTO"
+            android:layout_marginTop="8dp" />
+
+        <!-- Section header for Audio section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Audio Recording"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/purple_700"
+            android:layout_marginTop="16dp" />
+
+        <!-- Button to start/stop audio recording -->
+        <Button
+            android:id="@+id/btnRecordAudio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="RECORD AUDIO"
+            android:layout_marginTop="8dp" />
+
+        <!-- Controls for playing back the recorded audio -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp">
+
+            <Button android:id="@+id/btnPlayAudio" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="PLAY" android:enabled="false" />
+            <Button android:id="@+id/btnStopAudio" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="8dp" android:text="STOP" android:enabled="false" />
+
+        </LinearLayout>
+
+        <!-- Button to remove audio from the record -->
+        <Button
+            android:id="@+id/btnRemoveAudio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="REMOVE AUDIO"
+            android:layout_marginTop="8dp" />
+
+        <!-- Section header for interviewer notes -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Additional Information"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/purple_700"
+            android:layout_marginTop="16dp" />
+
+        <!-- Text area for multi-line notes -->
+        <EditText
+            android:id="@+id/etInterviewNotes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Interview Notes"
+            android:inputType="textMultiLine"
+            android:lines="4"
+            android:padding="12dp"
+            android:layout_marginTop="8dp"
+            android:background="@android:drawable/editbox_background" />
+
+        <!-- Action buttons at the bottom of the form -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="24dp">
+
+            <Button android:id="@+id/btnSave" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="SAVE" android:backgroundTint="@color/purple_500" />
+            <Button android:id="@+id/btnCancel" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="16dp" android:text="CANCEL" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

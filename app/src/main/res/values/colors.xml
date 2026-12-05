@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Root container for all color resource definitions -->
+<resources>
+    <color name="purple_200">#FFBB86FC</color> <!-- Light purple for accents -->
+    <color name="purple_500">#8B5A3C</color> <!-- Main primary theme color (brownish-purple) -->
+    <color name="purple_700">#6B422E</color> <!-- Darker primary variant for status bars -->
+    <color name="purple_50">#F5E6D8</color> <!-- Very light tint for backgrounds -->
+    <color name="teal_200">#FF03DAC5</color> <!-- Standard teal secondary color -->
+    <color name="teal_700">#FF018786</color> <!-- Darker teal variant -->
+    <color name="black">#FF000000</color> <!-- Standard solid black -->
+    <color name="white">#FFFFFFFF</color> <!-- Standard solid white -->
+    <color name="orange">#FF9800</color> <!-- Orange color for pending sync warnings -->
+    <color name="red">#FFF44336</color> <!-- Red for errors and delete actions -->
+    <color name="green">#FF4CAF50</color> <!-- Green for success and synced status -->
+    <color name="dark_gray">#FF333333</color> <!-- Dark gray for primary text -->
+    <color name="light_gray">#FFF5F5F5</color> <!-- Light gray for separators and backgrounds -->
+</resources>

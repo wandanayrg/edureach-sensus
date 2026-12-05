@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Scrollable container for the third page of the survey: Guardian Info -->
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"> <!-- Ensures background fills the screen -->
+
+    <!-- Vertical stack for all guardian-related input fields -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Page header title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Guardian Information"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/purple_700" />
+
+        <!-- Input field for the name of the parent or guardian -->
+        <EditText
+            android:id="@+id/etGuardianName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Guardian/Parent Name *"
+            android:inputType="textPersonName"
+            android:padding="12dp"
+            android:layout_marginTop="16dp"
+            android:background="@android:drawable/editbox_background" />
+
+        <!-- Input field for the guardian's contact phone number -->
+        <EditText
+            android:id="@+id/etGuardianPhone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Phone Number *"
+            android:inputType="phone"
+            android:padding="12dp"
+            android:layout_marginTop="16dp"
+            android:background="@android:drawable/editbox_background" />
+
+        <!-- Checkbox for confirming the guardian's participation consent -->
+        <CheckBox
+            android:id="@+id/cbConsent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="I consent to participate in this census" />
+
+    </LinearLayout>
+
+</androidx.core.widget.NestedScrollView>

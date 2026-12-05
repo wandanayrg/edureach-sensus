@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Root container for all style and theme definitions -->
+<resources>
+    <!-- Main application theme extending MaterialComponents Light theme -->
+    <style name="Theme.EduReachCensus" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- The primary branding color for the app -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <!-- A darker variant of the primary color for status bars -->
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <!-- The color for elements displayed on top of the primary color -->
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- The background color for the system status bar -->
+        <item name="android:statusBarColor">@color/purple_700</item>
+        <!-- Control whether the status bar uses dark icons (false = white icons) -->
+        <item name="android:windowLightStatusBar">false</item>
+        <!-- Default color for text throughout the application -->
+        <item name="android:textColor">@color/black</item>
+        <!-- Default background color for all activity windows -->
+        <item name="android:windowBackground">@color/white</item>
+    </style>
+</resources>

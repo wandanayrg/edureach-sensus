@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Root element for defining Auto Backup inclusion and exclusion rules -->
+<full-backup-content>
+    <!-- Include all files in the app's internal storage directory -->
+    <include domain="file" path="." />
+    <!-- Include all database files -->
+    <include domain="database" path="." />
+    <!-- Include all shared preferences files -->
+    <include domain="sharedpref" path="." />
+    <!-- Include all files in the app's external storage directory -->
+    <include domain="external" path="." />
+</full-backup-content>

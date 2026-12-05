@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Root element for defining content provider file paths -->
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Path for images stored in the app's external files directory -->
+    <external-files-path name="my_images" path="Pictures/" />
+    <!-- Path for audio files stored in the app's external music directory -->
+    <external-files-path name="my_audio" path="Music/" />
+    <!-- Path for general external storage files -->
+    <external-path name="external" path="." />
+    <!-- Path for application cache files -->
+    <cache-path name="cache" path="/" />
+    <!-- Path for internal application files -->
+    <files-path name="files" path="/" />
+</paths>

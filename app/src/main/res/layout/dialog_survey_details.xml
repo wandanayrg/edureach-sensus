@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Scrollable container for the detailed survey view dialog -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <!-- Vertical stack for all survey details -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Section header for child details -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CHILD INFORMATION"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/purple_700" />
+
+        <!-- Horizontal divider line -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="8dp"
+            android:background="@android:color/darker_gray" />
+
+        <!-- Display field for child's name -->
+        <TextView
+            android:id="@+id/tvChildName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Name: "
+            android:layout_marginBottom="4dp" />
+
+        <!-- Display field for child's age -->
+        <TextView
+            android:id="@+id/tvChildAge"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Age: "
+            android:layout_marginBottom="4dp" />
+
+        <!-- Display field for the district -->
+        <TextView
+            android:id="@+id/tvDistrict"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="District: "
+            android:layout_marginBottom="4dp" />
+
+        <!-- Display field for the primary reason -->
+        <TextView
+            android:id="@+id/tvReason"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Reason: "
+            android:layout_marginBottom="4dp" />
+
+        <!-- Display field for the 'Other' reason detail -->
+        <TextView
+            android:id="@+id/tvReasonOther"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Other Reason: "
+            android:layout_marginBottom="4dp"
+            android:visibility="gone" />
+
+        <!-- Section header for guardian details -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="GUARDIAN INFORMATION"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/purple_700" />
+
+        <!-- Horizontal divider line -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="8dp"
+            android:background="@android:color/darker_gray" />
+
+        <!-- Display field for guardian's name -->
+        <TextView
+            android:id="@+id/tvGuardianName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Name: "
+            android:layout_marginBottom="4dp" />
+
+        <!-- Display field for guardian's phone -->
+        <TextView
+            android:id="@+id/tvGuardianPhone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Phone: "
+            android:layout_marginBottom="4dp" />
+
+        <!-- Display field for consent status -->
+        <TextView
+            android:id="@+id/tvConsent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Consent: "
+            android:layout_marginBottom="4dp" />
+
+        <!-- Section header for interview notes -->
+        <TextView
+            android:id="@+id/tvInterviewNotesLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="INTERVIEW NOTES"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/purple_700"
+            android:visibility="gone" />
+
+        <!-- Display field for textual notes -->
+        <TextView
+            android:id="@+id/tvInterviewNotes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:layout_marginBottom="4dp"
+            android:visibility="gone" />
+
+        <!-- Section header for the captured photo -->
+        <TextView
+            android:id="@+id/tvPhotoLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="PHOTO"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/purple_700"
+            android:visibility="gone" />
+
+        <!-- ImageView to display the survey photo -->
+        <ImageView
+            android:id="@+id/ivPhoto"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginTop="8dp"
+            android:scaleType="centerCrop"
+            android:background="@android:drawable/editbox_background"
+            android:visibility="gone" />
+
+        <!-- Section header for audio recordings -->
+        <TextView
+            android:id="@+id/tvAudioLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="AUDIO"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/purple_700"
+            android:visibility="gone" />
+
+        <!-- Layout for audio playback buttons -->
+        <LinearLayout
+            android:id="@+id/audioControls"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp"
+            android:visibility="gone">
+
+            <!-- Button to start playing audio -->
+            <Button
+                android:id="@+id/btnPlayAudio"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="PLAY" />
+
+            <!-- Button to stop audio playback -->
+            <Button
+                android:id="@+id/btnStopAudio"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:text="STOP"
+                android:enabled="false" />
+
+        </LinearLayout>
+
+        <!-- Section header for record status -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="STATUS"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/purple_700" />
+
+        <!-- Horizontal divider line -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="8dp"
+            android:background="@android:color/darker_gray" />
+
+        <!-- Display field for sync status -->
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Status: "
+            android:layout_marginBottom="4dp" />
+
+        <!-- Display field for the record creation date -->
+        <TextView
+            android:id="@+id/tvTimestamp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Date: " />
+
+    </LinearLayout>
+
+</ScrollView>

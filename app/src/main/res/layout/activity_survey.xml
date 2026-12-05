@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Main container for the multi-page survey form -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@android:color/white">
+
+    <!-- Toolbar acting as the header of the survey screen -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/btnBack"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/purple_500"
+        app:title="New Survey"
+        app:titleTextColor="@android:color/white" />
+
+    <!-- Container for progress tracking UI -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:orientation="vertical">
+
+        <!-- Text displaying the current page number -->
+        <TextView
+            android:id="@+id/tvProgress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Page 1 of 4"
+            android:textSize="14sp"
+            android:textColor="@color/purple_700"
+            android:textStyle="bold" />
+
+        <!-- Horizontal progress bar showing visual completion -->
+        <ProgressBar
+            android:id="@+id/progressBar"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="6dp"
+            android:layout_marginTop="8dp"
+            android:progress="25"
+            android:progressTint="@color/purple_500" />
+
+    </LinearLayout>
+
+    <!-- Main content area that switches between different pages/fragments -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <!-- Inclusion of the first page: Child Info -->
+        <include
+            android:id="@+id/page1"
+            layout="@layout/page_child_info" />
+
+        <!-- Inclusion of the second page: Location Info (Initially hidden) -->
+        <include
+            android:id="@+id/page2"
+            layout="@layout/page_location_info"
+            android:visibility="gone" />
+
+        <!-- Inclusion of the third page: Guardian Info (Initially hidden) -->
+        <include
+            android:id="@+id/page3"
+            layout="@layout/page_guardian_info"
+            android:visibility="gone" />
+
+        <!-- Inclusion of the fourth page: Additional Info (Initially hidden) -->
+        <include
+            android:id="@+id/page4"
+            layout="@layout/page_additional_info"
+            android:visibility="gone" />
+
+    </FrameLayout>
+
+    <!-- Footer navigation bar with Previous and Next buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:background="@android:color/white"
+        android:elevation="8dp">
+
+        <!-- Button to go back to the previous page -->
+        <Button
+            android:id="@+id/btnPrevious"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Previous"
+            android:enabled="false" />
+
+        <!-- Button to go to the next page or submit the form -->
+        <Button
+            android:id="@+id/btnNext"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="16dp"
+            android:text="Next" />
+
+    </LinearLayout>
+
+</LinearLayout>
